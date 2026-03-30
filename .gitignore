@@ -2,3 +2,4 @@
 # datas
 datas/*
 !datas/projet.zip
+config.php
