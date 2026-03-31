@@ -18,9 +18,12 @@ require_once'../config.php';
 if (!isset($_GET['p'])){
     // nous sommes dans l'accueil
     include ROOT_PATH."/view/homepage.php";
+
 }elseif(in_array($_GET['p'],ARRAY_VALID_PAGES)){
+
      include ROOT_PATH."/view/".$_GET['p'].".php";
 }else {
+     
      include ROOT_PATH."/view/error404.php";
 }
 
