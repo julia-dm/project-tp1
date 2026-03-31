@@ -9,9 +9,21 @@
  * dessous
 ***********************/
 require_once'../config.php';
+
+/***********************
+*Routage entre les diverses vues 
+***********************/
+// si non existance de la var 
+// $_GET nomée 'p'
+if (!isset($_GET['p'])){
+    // nous simmes dans l'accueil
+    include ROOT_PATH."/view/homepage.php";
+
+}
+
 //test de const 
-echo "Racine du projet :".ROOT_PATH;
+//echo "Racine du projet :".ROOT_PATH;
 // affichage des pages accéptées 
-echo "<pre>";
-print_r(ARRAY_VALID_PAGES);
-echo "</pre>";
+//echo "<pre>";
+//print_r(ARRAY_VALID_PAGES);
+//echo "</pre>";
