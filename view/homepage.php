@@ -9,17 +9,10 @@
 <body>
 
     <header>
-        <nav>
-            <a href="index.html" class="logo">DevPortfolio</a>
-            <button class="menu-toggle">☰</button>
-            <ul class="nav-links">
-                <li><a href="index.html" class="active">Accueil</a></li>
-                <li><a href="a-propos.html">À propos</a></li>
-                <li><a href="competences.html">Compétences</a></li>
-                <li><a href="projets.html">Projets</a></li>
-                <li><a href="contact.html">Contact</a></li>
-            </ul>
-        </nav>
+       <?php 
+       include ROOT_PATH."/view/inc/menu.php";
+       
+       ?>
     </header>
 
     <main>
