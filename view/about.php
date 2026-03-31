@@ -24,3 +24,12 @@
             </p>
         </div>
     </main>
+        <footer>
+       <?php 
+       include ROOT_PATH."/view/inc/footer.php";
+       ?>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
