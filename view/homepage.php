@@ -11,7 +11,6 @@
     <header>
        <?php 
        include ROOT_PATH."/view/inc/menu.php";
-       
        ?>
     </header>
 
@@ -27,7 +26,9 @@
     </main>
 
     <footer>
-        <p>&copy; 2026 - Portfolio Développeur PHP / React. Construit en HTML/CSS/JS natif.</p>
+       <?php 
+       include ROOT_PATH."/view/inc/footer.php";
+       ?>
     </footer>
 
     <script src="js/script.js"></script>
