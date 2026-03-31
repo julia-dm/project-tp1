@@ -8,4 +8,4 @@
                 <li><a href="./?p=projects">Projets</a></li>
                 <li><a href="./?p=contact">Contact</a></li>
             </ul>
-</nav>
+        </nav>

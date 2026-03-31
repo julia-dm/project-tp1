@@ -16,12 +16,12 @@ require_once'../config.php';
 // si non existance de la var 
 // $_GET nomée 'p'
 if (!isset($_GET['p'])){
-    // nous simmes dans l'accueil
+    // nous sommes dans l'accueil
     include ROOT_PATH."/view/homepage.php";
-}elseif(in_array($_GET('p'),ARRAY_VALID_PAGES)){
-    include ROOT_PATH."/view/".$_GET['p'].".php";
+}elseif(in_array($_GET['p'],ARRAY_VALID_PAGES)){
+     include ROOT_PATH."/view/".$_GET['p'].".php";
 }else {
-     include ROOT_PATH."/view/404.php";
+     include ROOT_PATH."/view/error404.php";
 }
 
 //test de const 
