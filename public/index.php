@@ -18,7 +18,6 @@ require_once'../config.php';
 if (!isset($_GET['p'])){
     // nous simmes dans l'accueil
     include ROOT_PATH."/view/homepage.php";
-
 }
 
 //test de const 
