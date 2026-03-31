@@ -1,11 +1,11 @@
  <nav>
-            <a href="index.html" class="logo">Portfolio</a>
+            <a href="./" class="logo">Portfolio</a>
             <button class="menu-toggle">☰</button>
             <ul class="nav-links">
-                <li><a href="index.html" class="active">Accueil</a></li>
-                <li><a href="a-propos.html">À propos</a></li>
-                <li><a href="competences.html">Compétences</a></li>
-                <li><a href="projets.html">Projets</a></li>
-                <li><a href="contact.html">Contact</a></li>
+                <li><a href="./" class="active">Accueil</a></li>
+                <li><a href="./?p=about">À propos</a></li>
+                <li><a href="./?p=skills">Compétences</a></li>
+                <li><a href="./?p=projects">Projets</a></li>
+                <li><a href="./?p=contact">Contact</a></li>
             </ul>
-        </nav>
+</nav>
